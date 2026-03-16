@@ -1,4 +1,4 @@
-package main.java.unit02.lombok.lecturer;
+package unit02.lombok.lecturer;
 
 public class MainClassic
 {
